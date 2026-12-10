@@ -118,9 +118,7 @@ int main() {
 
 ## OUTPUT
 
-<img width="378" height="247" alt="Screenshot 2026-05-17 210933" src="https://github.com/user-attachments/assets/0cecd0b2-e985-42af-acde-0da8acfbec84" />
-
-<img width="396" height="77" alt="Screenshot 2026-05-17 210952" src="https://github.com/user-attachments/assets/30709949-c070-4599-8ef0-2de2abf19d28" />
+<img width="2170" height="725" alt="image" src="https://github.com/user-attachments/assets/b951b61e-7233-49e9-a572-d8ebc77ee168" />
 
 # RESULT:
 The program is executed successfully.
